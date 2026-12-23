@@ -1,0 +1,7 @@
+fastapi
+openai
+aiosqlite
+python-dotenv
+pytest
+pytest-cov
+httpx
